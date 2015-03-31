@@ -4,7 +4,7 @@
 * Java (Optional for Tweet Collection)
 
 #Installation
-1. Download/Clone GooTweeter
+1. Download/Clone GeoTweeter
 2. In the GeoTweeter directory run: node install
 3. Edit the package.json and make sure config.db_url is set properly for your MongoDB setup
 
