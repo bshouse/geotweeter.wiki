@@ -25,6 +25,8 @@ This will collect 10,000 Geo Tweets that fit your search and exit. Want somethin
 1. Move into bin/
 2. Run: node loadTweets.js [file OR /path/to/directory/]
 
+(Note: The files must be stringified JSON with one tweet per line)
+
 ##Create Indexes
 
 1. Move into bin/
