@@ -1,1 +1,11 @@
-Welcome to the geotweeter wiki!
+#What does it do
+
+Given a set of Geo Tagged tweets, the application will:
+
+1. Identify the Country and State/Province 
+2. Identify the local Time Zone
+3. Summarize the tweets from a World/Country perspective
+4. Generate a heat map visualization for all the countries in the world
+5. Generate a heat map visualization for all states/provinces in a country
+6. Graph tweets by Day of the Week (TODO)
+7. Graph tweets by Hour of the Day (TODO) 
