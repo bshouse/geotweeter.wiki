@@ -6,6 +6,7 @@
 #Installation
 1. Download/Clone GooTweeter
 2. In the GeoTweeter directory run: node install
+3. Edit the package.json and make sure config.db_url is set properly for your MongoDB setup
 
 #Collection Tweets
 (Note: This is optional and can be skipped if you already have GeoTagged Tweets)
@@ -15,19 +16,31 @@
 
 This will collect 10,000 Geo Tweets that fit your search and exit. Want something else? Check out the TwitterGeoSampler repository. [https://github.com/bshouse/twitter-geo-sampler]
 
-#Loading Data
+
+#Running
+(Note: MongoDB must be running)
+
+##Loading Data
+
 1. Move into bin/
 2. Run: node loadTweets.js [file OR /path/to/directory/]
 
-#Create Indexes
+##Create Indexes
+
 1. Move into bin/
 2. Run: node createIndexes.js
 
-#Run the webserver
+##Generate High level Summary
+
+1. Move into bin/
+2. Run: node createWorldSummary.js
+3. Run: node createCountrySummary.js
+
+##Run the webserver
 1. Move into the GeoTweeter root directory
 2. Run: node .
 
-#Browsing the Website
+##Browsing the Website
 1. Open your web browser
 2. Navigate to: http://localhost:3000
 
