@@ -9,6 +9,7 @@
 
 #Collection Tweets
 (Note: This is optional and can be skipped if you already have GeoTagged Tweets)
+
 1. Move into bin/Geo/TwitterGeoSampler
 2. Run: java -jar TwitterGeoSampler.jar searchTerm1 searchTerm2 searchTermX
 
