@@ -1,7 +1,7 @@
 #Requirements
-MongoDB
-Node
-Java (Optional for Tweet Collection)
+* MongoDB
+* Node
+* Java (Optional for Tweet Collection)
 
 #Installation
 1. Download/Clone GooTweeter
