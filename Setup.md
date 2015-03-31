@@ -1,0 +1,33 @@
+#Requirements
+MongoDB
+Node
+Java (Optional for Tweet Collection)
+
+#Installation
+1. Download/Clone GooTweeter
+2. In the GeoTweeter directory run: node install
+
+#Collection Tweets
+(Note: This is optional and can be skipped if you already have GeoTagged Tweets)
+1. Move into bin/Geo/TwitterGeoSampler
+2. Run: java -jar TwitterGeoSampler.jar searchTerm1 searchTerm2 searchTermX
+
+This will collect 10,000 Geo Tweets that fit your search and exit. Want something else? Check out the TwitterGeoSampler repository. [https://github.com/bshouse/twitter-geo-sampler]
+
+#Loading Data
+1. Move into bin/
+2. Run: node loadTweets.js [file OR /path/to/directory/]
+
+#Create Indexes
+1. Move into bin/
+2. Run: node createIndexes.js
+
+#Run the webserver
+1. Move into the GeoTweeter root directory
+2. Run: node .
+
+#Browsing the Website
+1. Open your web browser
+2. Navigate to: http://localhost:3000
+
+
