@@ -3,11 +3,13 @@ This script reduces the data in the database (see loadTweets.js) into a high lev
 
 #How does it work?
 The root level of the object contains the World counts of:
+
 1. All tweets in the DB (total)
 2. Tweets by Point (point)
 3. Tweets by Place (place)
 
 Then, for each country it nests an object key'd by the country name that contains counts of:
+
 1. All tweets in the DB (total)
 2. Tweets by Point (point)
 3. Tweets by Place (place)
@@ -15,3 +17,4 @@ Then, for each country it nests an object key'd by the country name that contain
 
 #What does it look like?
 Reloading my DB with fresh data. I will update...
+
