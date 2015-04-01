@@ -13,7 +13,7 @@ Then, for each country it nests an object key'd by the country name that contain
 1. All tweets in the DB (total)
 2. Tweets by Point (point)
 3. Tweets by Place (place)
-4. RGB heat mapping for the current country compared to the rest
+4. RGB heat mapping for the current country compared to the rest (heat)
 
 #What does it look like?
 Reloading my DB with fresh data. I will update...
