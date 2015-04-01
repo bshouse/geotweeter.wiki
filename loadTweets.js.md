@@ -17,13 +17,13 @@ The input file(s) must be a simple JSON.stringify() object that represents a sin
     	},
     	"properties" : {
     		"point" : true,
-    		"id" : "578711319282630657",
-    		"text" : "@OiDerick se tranca no quarto e fingi q ta dormindo qndo alguem chegar perto do seu quarto",
-    		"user_id" : "858962084",
-    		"screen_name" : "_beckermirela",
-    		"country" : "Brazil",
-    		"state" : "Santa Catarina",
-    		"timezone" : "America/Sao_Paulo",
+    		"id" : "##################657",
+    		"text" : "Yo, I'm on twitter. Tweet me up.",
+    		"user_id" : "AB###234234",
+    		"screen_name" : "TwitterUser",
+    		"country" : "TweetCountry",
+    		"state" : "StateOrProvince",
+    		"timezone" : "LocalTimeZone",
     		"local_timestamp" : "Thu Mar 19 21:15:05 -0300 2015",
     		"local_hour" : "21",
     		"local_doy" : "78",
@@ -32,3 +32,19 @@ The input file(s) must be a simple JSON.stringify() object that represents a sin
     }
 
 The first part of the object is the GeoJSON data. The **properties** object contains the tweet and derived data.
+* properties.point is true when the tweet had coordinates and false when identified as a place (usually a GeoJSON polygon)
+* properties.id is the twitter id_str
+* properties.text is the twitter text
+* properties.user_id is the twitter user id
+* properties.screen_name is the twitter user's screen name
+* properties.country is the country identified based on the geo tag
+* properties.state is the state/province identified based on the geo tag
+* properties.timezone is the timezone the tweet was sent from based on the geo tag
+* properties.local_timestamp is the timestamp in the timezone based on the geo tag
+* properties.local_hour is the local hour of the day that the tweet was sent
+* properties.local_dow is the local day of the week (Monday, Tuesday, etc) that the tweet was sent
+* properties.local_doy is the day of the year the tweet was send (1 - 365)
+
+
+
+
