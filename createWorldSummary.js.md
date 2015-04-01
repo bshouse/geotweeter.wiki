@@ -15,6 +15,8 @@ Then, for each country it nests an object key'd by the country name that contain
 3. Tweets by Place (place)
 4. RGB heat mapping for the current country compared to the rest (heat)
 
+This information is saved to the **summary** collection in the DB.
+
 #What does it look like?
 Reloading my DB with fresh data. I will update...
 
