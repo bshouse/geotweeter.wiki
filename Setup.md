@@ -19,6 +19,7 @@ This will collect 10,000 Geo Tweets that fit your search and exit. Want somethin
 
 #Running
 (Note: MongoDB must be running for all the following sections)
+
 i.e. ```$ mongod --dbpath [path to db] --nojournal``` for development
 
 ##Loading Data
