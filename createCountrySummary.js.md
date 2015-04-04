@@ -18,5 +18,21 @@ Then, for each State/Province it nests an object key'd by the State/Province nam
 This information is saved into the **summary** collection in the DB.
 
 #What does it look like?
-Reloading my DB with fresh data. I will update...
+    {
+    	"_id" : ObjectId("551cc29546b30ddd2ca40708"),
+    	"name" : "Country",
+    	"total" : 274,
+    	"places" : 163,
+    	"points" : 111,
+    	"State/Province Name" : {
+    		"total" : 67,
+    		"places" : 0,
+    		"points" : 67,
+    		"percent" : 0.24452554744525548,
+    		"heat" : "rgb(0,207,48)"
+    	}
+            .
+            .
+            .
+    }
 
