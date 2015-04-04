@@ -18,5 +18,21 @@ Then, for each country it nests an object key'd by the country name that contain
 This information is saved to the **summary** collection in the DB.
 
 #What does it look like?
-Reloading my DB with fresh data. I will update...
+    {
+    	"_id" : ObjectId("551cc29446b30ddd2ca40707"),
+    	"name" : "World",
+    	"total" : 5439555,
+     	"places" : 1127950,
+    	"points" : 4311605,
+    	"Country Name" : {
+     		"total" : 274,
+    		"places" : 163,
+    		"points" : 111,
+    		"percent" : 0.00005037176754348471,
+    		"heat" : "rgb(0,0,255)"
+    	}
+        .
+        .
+        .
+    }
 
