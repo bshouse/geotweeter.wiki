@@ -2,7 +2,7 @@
 A script that counts all the tweet by day of the week for the world and each country.
 
 #How does it work?
-
+TDB
 
 #What does it look like?
     {
