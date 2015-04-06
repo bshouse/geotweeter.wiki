@@ -2,6 +2,7 @@
 The script count the number of tweets by hour (0-23) for the world and each country.
 
 #How does it work?
+TDB
 
 #What does it look like?
     {
