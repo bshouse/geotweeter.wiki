@@ -7,3 +7,7 @@
 [createWorldSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldSummary.js)
 
 [createCountrySummary.js](https://github.com/bshouse/geotweeter/wiki/createCountrySummary.js)
+
+[createWorldDaySummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldDaySummary.js)
+
+[createWorldHourSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldHourSummary.js)
