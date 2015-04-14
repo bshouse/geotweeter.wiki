@@ -1,12 +1,15 @@
 #Requirements
 * MongoDB
 * Node
+* Ruby
 * Java (Optional for Tweet Collection)
 
 #Installation
 1. Download/Clone GeoTweeter
 2. In the GeoTweeter directory run: npm install
-3. Edit the package.json and make sure config.db_url is set properly for your MongoDB setup
+3. In the GeoTweeter directory run: bundler install
+4. Edit the package.json and make sure config.db_url is set properly for your MongoDB setup
+5. Edit the config.yml and make sure IP/Ports are okay
 
 #Collection Tweets
 (Note: This is optional and can be skipped if you already have GeoTagged Tweets)
@@ -42,7 +45,7 @@ i.e. ```$ mongod --dbpath [path to db] --nojournal``` for development
 
 ##Run the webserver
 1. Move into the GeoTweeter root directory
-2. Run: node .
+2. Run: ruby geoapp.rb
 
 ##Browsing the Website
 1. Open your web browser
