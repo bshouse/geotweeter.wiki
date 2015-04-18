@@ -1,7 +1,7 @@
 [Home](https://github.com/bshouse/geotweeter/wiki)
 
 [Setup](https://github.com/bshouse/geotweeter/wiki/Setup)
-
+-
 [loadTweets.js](https://github.com/bshouse/geotweeter/wiki/loadTweets.js)
 
 [createWorldSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldSummary.js)
@@ -11,3 +11,5 @@
 [createWorldDaySummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldDaySummary.js)
 
 [createWorldHourSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldHourSummary.js)
+
+[createUserSummary.js](https://github.com/bshouse/geotweeter/wiki/createUserSummary.js)
