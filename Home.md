@@ -11,3 +11,6 @@ Given a set of Geo Tagged tweets, the application will:
 7. Graph tweets by Hour of the Day
 8. Textual Analysis Trends
 9. Image Analysis 
+10. User counts by
+ * Number of tweets
+ * Number of screen name changes
