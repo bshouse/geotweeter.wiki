@@ -42,10 +42,15 @@ i.e. ```$ mongod --dbpath [path to db] --nojournal``` for development
 1. Move into bin/
 2. Run: node createWorldSummary.js
 3. Run: node createCountrySummary.js
+4. Run: node createWorldDaySummary.js
+5. Run: node createWorldHourSummary.js
+6. Run: node createUserSummary.js
 
 ##Run the webserver
 1. Move into the GeoTweeter root directory
-2. Run: ruby geoapp.rb
+2a. Run Production: ruby geoapp.rb
+2b. Run Test: npm start
+
 
 ##Browsing the Website
 1. Open your web browser
