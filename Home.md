@@ -14,3 +14,6 @@ Given a set of Geo Tagged tweets, the application will:
 10. User counts by
  * Number of tweets
  * Number of screen name changes
+11. User Travel count by:
+ * Number of countries tweet'd from
+ * Number of states/provinces tweet'd from
