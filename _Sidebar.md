@@ -13,3 +13,5 @@
 [createWorldHourSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldHourSummary.js)
 
 [createUserSummary.js](https://github.com/bshouse/geotweeter/wiki/createUserSummary.js)
+
+[createTravelSummary.js](https://github.com/bshouse/geotweeter/wiki/createTravelSummary.js)
