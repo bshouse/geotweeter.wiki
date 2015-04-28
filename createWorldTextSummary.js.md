@@ -1,3 +1,6 @@
+# Smiley Face Analysis
+
+***
 # What is it?
 This script reduces the data in the database (see loadTweets.js) into a high level summary by Country. Providing the percentage of tweets that contain smiley faces for each country. 
 
