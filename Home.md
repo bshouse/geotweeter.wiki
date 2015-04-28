@@ -5,8 +5,8 @@ Given a set of Geo Tagged tweets, the application will:
 1. Identify the Country and State/Province: [loadTweets.js](https://github.com/bshouse/geotweeter/wiki/loadTweets.js) 
 2. Identify the local Time Zone
 3. Summarize the tweets from a World/Country perspective
-* [createWorldSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldSummary.js)
-* [createCountrySummary.js](https://github.com/bshouse/geotweeter/wiki/createCountrySummary.js)
+ * [createWorldSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldSummary.js)
+ * [createCountrySummary.js](https://github.com/bshouse/geotweeter/wiki/createCountrySummary.js)
 4. Generate a heat map visualization for all the countries in the world
 5. Generate a heat map visualization for all states/provinces in a country 
 6. Graph tweets by Day of the Week: [createWorldDaySummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldDaySummary.js)
