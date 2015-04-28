@@ -14,7 +14,7 @@ Given a set of Geo Tagged tweets, the application will:
 10. User counts by: [createUserSummary.js](https://github.com/bshouse/geotweeter/wiki/createUserSummary.js)
  * Number of tweets
  * Number of screen name changes
-11. User Travel count by:[createTravelSummary.js](https://github.com/bshouse/geotweeter/wiki/createTravelSummary.js)
+11. User Travel count by: [createTravelSummary.js](https://github.com/bshouse/geotweeter/wiki/createTravelSummary.js)
  * Number of countries tweet'd from
  * Number of states/provinces tweet'd from
 
