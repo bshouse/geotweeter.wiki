@@ -6,6 +6,8 @@
 
 [createWorldSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldSummary.js)
 
+[createWorldTextSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldTextSummary.js)
+
 [createCountrySummary.js](https://github.com/bshouse/geotweeter/wiki/createCountrySummary.js)
 
 [createWorldDaySummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldDaySummary.js)
