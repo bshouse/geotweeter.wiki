@@ -45,6 +45,8 @@ i.e. ```$ mongod --dbpath [path to db] --nojournal``` for development
 4. Run: node createWorldDaySummary.js
 5. Run: node createWorldHourSummary.js
 6. Run: node createUserSummary.js
+7. Run: node createWorldTextSummary.js
+8. Run: node createWorldTravelSummary.js
 
 ##Run the webserver
 1. Move into the GeoTweeter root directory
