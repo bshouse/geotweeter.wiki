@@ -21,6 +21,7 @@ The input file(s) must be a simple JSON.stringify() object that represents a sin
     		"text" : "Yo, I'm on twitter. Tweet me up.",
     		"user_id" : "AB###234234",
     		"screen_name" : "TwitterUser",
+                "media" : "either picture or video link"
     		"country" : "TweetCountry",
     		"state" : "StateOrProvince",
     		"timezone" : "LocalTimeZone",
@@ -37,6 +38,7 @@ The first part of the object is the GeoJSON data. The **properties** object cont
 * properties.text is the twitter text
 * properties.user_id is the twitter user id
 * properties.screen_name is the twitter user's screen name
+*properties.media is the media collection - picture or video in the tweet
 * properties.country is the country identified based on the geo tag
 * properties.state is the state/province identified based on the geo tag
 * properties.timezone is the timezone the tweet was sent from based on the geo tag
