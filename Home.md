@@ -3,7 +3,7 @@
 Given a set of Geo Tagged tweets, the application will:
 
 1. Identify the Country and State/Province: [loadTweets.js](https://github.com/bshouse/geotweeter/wiki/loadTweets.js) 
-2. Identify the local Time Zone
+2. Identify the local Time Zone: [loadTweets.js](https://github.com/bshouse/geotweeter/wiki/loadTweets.js)
 3. Summarize the tweets from a World/Country perspective
  * [createWorldSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldSummary.js)
  * [createCountrySummary.js](https://github.com/bshouse/geotweeter/wiki/createCountrySummary.js)
