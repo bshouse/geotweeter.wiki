@@ -21,7 +21,7 @@ The input file(s) must be a simple JSON.stringify() object that represents a sin
     		"text" : "Yo, I'm on twitter. Tweet me up.",
     		"user_id" : "AB###234234",
     		"screen_name" : "TwitterUser",
-                "media" : "either picture or video link",
+    		"media" : "either picture or video link",
     		"country" : "TweetCountry",
     		"state" : "StateOrProvince",
     		"timezone" : "LocalTimeZone",
