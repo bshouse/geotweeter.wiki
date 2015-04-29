@@ -1,5 +1,6 @@
 #What is it?
 A script that counts all the tweet by day of the week for the world and each country.
+The script also shows the media tweets from the counted total tweets by all the days of the week. 
 
 #How does it work?
 TDB
@@ -70,6 +71,16 @@ TDB
     				"count" : 26
     			}
     		],
+    		"country_media" : [
+    		0,
+    		0,
+    		3,
+    		0,
+    		6,
+    		0,
+    		0,
+    		],
+    		"country_media_total" : 9
     		"total" : 274
     	}
     .
