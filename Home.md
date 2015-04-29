@@ -12,7 +12,7 @@ Given a set of Geo Tagged tweets, the application will:
 6. Graph tweets by Day of the Week: [createWorldDaySummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldDaySummary.js)
 7. Graph tweets by Hour of the Day: [createWorldHourSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldHourSummary.js)
 8. Textual Analysis Trends: [createWorldTextSummary.js](https://github.com/bshouse/geotweeter/wiki/createWorldTextSummary.js)
-9. Image Analysis 
+9. Image Analysis - Counts the media tweets from the set of collected tweets at the world level, then country level, then state/province level, then for the each day of the week and in the last for the each hour of the day. 
 10. User counts by: [createUserSummary.js](https://github.com/bshouse/geotweeter/wiki/createUserSummary.js)
  * Number of tweets
  * Number of screen name changes
