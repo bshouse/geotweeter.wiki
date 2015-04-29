@@ -1,5 +1,6 @@
 #What is it?
 The script count the number of tweets by hour (0-23) for the world and each country.
+The script also shows the media tweets separately from the total counted tweets each hour. 
 
 #How does it work?
 TDB
@@ -40,7 +41,7 @@ TDB
     			2,
     			0,
     			5,
-   			3,
+  			3,
     			3,
     			6,
     			6,
@@ -62,6 +63,33 @@ TDB
     			14,
     			3
     		],
+    		"country_media" : [
+    			2,
+    			0,
+    			0,
+  			0,
+    			0,
+    			0,
+    			0,
+    			3,
+    			1,
+    			0,
+    			0,
+    			0,
+    			0,
+    			3,
+    			0,
+    			0,
+    			0,
+    			0,
+    			0,
+    			0,
+    			0,
+    			0,
+    			0,
+    			0
+    		]
+   		"country_media_total" : 9
    		"total" : 274
     	},
     .
