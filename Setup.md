@@ -96,6 +96,8 @@ i.e. ```$ mongod --dbpath [path to db] --nojournal``` for development
 
 ##Browsing the Website
 1. Open your web browser
-2. Navigate to: http://localhost:3000
+2. Navigate to: 
+ * Production- http://localhost:3000
+ * Test- http://localhost:3001
 
 
