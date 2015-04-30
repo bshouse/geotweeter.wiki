@@ -34,6 +34,13 @@
     ````
 
 * Ruby
+    ```
+    sinatra
+    thin
+    mongo
+    bson_ext
+    json
+    ```
 * Java (Optional for Tweet Collection)
 
 #Installation
