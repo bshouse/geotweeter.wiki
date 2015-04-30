@@ -3,14 +3,12 @@
 * MongoDB
 * Node
  * Dependencies
-    ```
-    bson
+    ```bson
     line-reader
     moment-timezone
     mongodb
     turf
-    classnames
-    ````
+    classnames````
  * Peer Dependencies
 
     react
