@@ -57,7 +57,7 @@
 1. Move into bin/Geo/TwitterGeoSampler
 2. Run: java -jar TwitterGeoSampler.jar searchTerm1 searchTerm2 searchTermX
 
-This will collect 10,000 Geo Tweets that fit your search and exit. Want something else? Check out the TwitterGeoSampler repository. [https://github.com/bshouse/twitter-geo-sampler]
+This will collect 10,000 Geo Tweets that fit your search and exit. Want something else? Check out the [TwitterGeoSampler](https://github.com/bshouse/twitter-geo-sampler) repository.
 
 
 #Running
