@@ -47,8 +47,9 @@
 1. Download/Clone GeoTweeter
 2. In the GeoTweeter directory run: npm install
 3. In the GeoTweeter directory run: bundler install
-4. Edit the package.json and make sure config.db_url is set properly for your MongoDB setup
-5. Edit the config.yml and make sure IP/Ports are okay
+4. Edit the package.json and make sure:
+ * config.db_url is set properly for your MongoDB setup
+ * webserver ip/port are correct
 
 #Collection Tweets
 (Note: This is optional and can be skipped if you already have GeoTagged Tweets)
