@@ -8,13 +8,15 @@
     moment-timezone
     mongodb
     turf
-    classnames````
+    classnames
+    ````
+
  * Peer Dependencies
+    ```react
+    ```
 
-    react
  * Development Dependencies
-
-    browser-sync
+    ````browser-sync
     css-loader
     extract-text-webpack-plugin
     gulp
@@ -26,6 +28,8 @@
     react-tools
     style-loader
     webpack
+    ````
+
 * Ruby
 * Java (Optional for Tweet Collection)
 
