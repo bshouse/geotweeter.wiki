@@ -3,7 +3,8 @@
 * MongoDB
 * Node
  * Dependencies
-    ```bson
+    ```
+    bson
     line-reader
     moment-timezone
     mongodb
@@ -17,7 +18,8 @@
     ```
 
  * Development Dependencies
-    ````browser-sync
+    ```
+    browser-sync
     css-loader
     extract-text-webpack-plugin
     gulp
