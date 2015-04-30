@@ -12,7 +12,8 @@
     ````
 
  * Peer Dependencies
-    ``` react
+    ```
+    react
     ```
 
  * Development Dependencies
