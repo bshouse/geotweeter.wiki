@@ -3,27 +3,27 @@
 * MongoDB
 * Node
  * Dependencies
-    bson
-    line-reader
-    moment-timezone
-    mongodb
-    turf
-    classnames
+   * bson
+   * line-reader
+   * moment-timezone
+   * mongodb
+   * turf
+   * classnames
  * Peer Dependencies
-    react
+   * react
  * Development Dependencies
-    browser-sync
-    css-loader
-    extract-text-webpack-plugin
-    gulp
-    gulp-util
-    jest-cli
-    jsx-loader
-    lodash
-    react
-    react-tools
-    style-loader
-    webpack
+   * browser-sync
+   * css-loader
+   * extract-text-webpack-plugin
+   * gulp
+   * gulp-util
+   * jest-cli
+   * jsx-loader
+   * lodash
+   * react
+   * react-tools
+   * style-loader
+   * webpack
 * Ruby
 * Java (Optional for Tweet Collection)
 
